@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.peminjaman.aplikasipeminjamanpc.RiwayatController">
+
+    <children>
+
+        <BorderPane prefHeight="720.0" prefWidth="1280.0">
+
+            <!-- HEADER -->
+            <top>
+                <HBox alignment="CENTER_LEFT">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+
+                    <children>
+                        <Label text="Riwayat Peminjaman">
+                            <font>
+                                <Font size="24"/>
+                            </font>
+                        </Label>
+                    </children>
+
+                </HBox>
+            </top>
+
+            <!-- SIDEBAR -->
+            <left>
+
+                <VBox spacing="15" prefWidth="200" alignment="TOP_CENTER">
+
+                    <padding>
+                        <Insets top="20" left="15" right="15"/>
+                    </padding>
+
+                    <children>
+
+                        <Button text="Dashboard"
+                                prefWidth="170"
+                                onAction="#dashboard"/>
+
+                        <Button text="Data PC"
+                                prefWidth="170"
+                                onAction="#dataPC"/>
+
+                        <Button text="Peminjaman"
+                                prefWidth="170"
+                                onAction="#peminjaman"/>
+
+                        <Button text="Riwayat"
+                                prefWidth="170"
+                                onAction="#riwayat"/>
+
+                    </children>
+
+                </VBox>
+
+            </left>
+
+            <!-- CONTENT -->
+            <center>
+
+                <VBox spacing="15">
+
+                    <padding>
+                        <Insets top="20" left="20" right="20" bottom="20"/>
+                    </padding>
+
+                    <children>
+
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+
+                            <Label text="Cari"/>
+
+                            <TextField fx:id="txtCari"
+                                       promptText="Cari Nama Peminjam"/>
+
+                            <Button text="Refresh"/>
+
+                        </HBox>
+
+                        <TableView fx:id="tableRiwayat"
+                                   VBox.vgrow="ALWAYS">
+
+                            <columns>
+
+                                <TableColumn text="ID"
+                                             prefWidth="70"/>
+
+                                <TableColumn text="Nama Peminjam"
+                                             prefWidth="180"/>
+
+                                <TableColumn text="Nama PC"
+                                             prefWidth="150"/>
+
+                                <TableColumn text="Tanggal Pinjam"
+                                             prefWidth="160"/>
+
+                                <TableColumn text="Tanggal Kembali"
+                                             prefWidth="170"/>
+
+                                <TableColumn text="Status"
+                                             prefWidth="120"/>
+
+                            </columns>
+
+                        </TableView>
+
+                    </children>
+
+                </VBox>
+
+            </center>
+
+            <!-- FOOTER -->
+            <bottom>
+
+                <HBox alignment="CENTER">
+
+                    <padding>
+                        <Insets top="10" bottom="10"/>
+                    </padding>
+
+                    <children>
+
+                        <Label text="© 2026 Aplikasi Peminjaman PC"/>
+
+                    </children>
+
+                </HBox>
+
+            </bottom>
+
+        </BorderPane>
+
+    </children>
+
+</AnchorPane>

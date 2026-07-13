@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.peminjaman.aplikasipeminjamanpc.PeminjamanController">
+
+    <children>
+
+        <BorderPane prefHeight="720.0" prefWidth="1280.0">
+
+            <!-- HEADER -->
+            <top>
+                <HBox alignment="CENTER_LEFT">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+
+                    <children>
+                        <Label text="Data Peminjaman">
+                            <font>
+                                <Font size="24"/>
+                            </font>
+                        </Label>
+                    </children>
+                </HBox>
+            </top>
+
+            <!-- SIDEBAR -->
+            <left>
+
+                <VBox spacing="15" prefWidth="200" alignment="TOP_CENTER">
+
+                    <padding>
+                        <Insets top="20" left="15" right="15"/>
+                    </padding>
+
+                    <children>
+
+                        <Button text="Dashboard"
+                                prefWidth="170"
+                                onAction="#dashboard"/>
+
+                        <Button text="Data PC"
+                                prefWidth="170"
+                                onAction="#dataPC"/>
+
+                        <Button text="Peminjaman"
+                                prefWidth="170"
+                                onAction="#peminjaman"/>
+
+                        <Button text="Riwayat"
+                                prefWidth="170"
+                                onAction="#riwayat"/>
+
+                    </children>
+
+                </VBox>
+
+            </left>
+
+            <!-- CONTENT -->
+            <center>
+
+                <VBox spacing="15">
+
+                    <padding>
+                        <Insets top="20" left="20" right="20" bottom="20"/>
+                    </padding>
+
+                    <children>
+
+                        <GridPane hgap="10" vgap="10">
+
+                            <children>
+
+                                <Label text="Nama Peminjam"
+                                       GridPane.rowIndex="0"
+                                       GridPane.columnIndex="0"/>
+
+                                <TextField fx:id="txtNama"
+                                           promptText="Masukkan Nama"
+                                           GridPane.rowIndex="0"
+                                           GridPane.columnIndex="1"/>
+
+                                <Label text="Nama PC"
+                                       GridPane.rowIndex="1"
+                                       GridPane.columnIndex="0"/>
+
+                                <ComboBox fx:id="cmbPC"
+                                          prefWidth="250"
+                                          GridPane.rowIndex="1"
+                                          GridPane.columnIndex="1"/>
+
+                                <Label text="Tanggal Pinjam"
+                                       GridPane.rowIndex="2"
+                                       GridPane.columnIndex="0"/>
+
+                                <DatePicker fx:id="dpPinjam"
+                                            GridPane.rowIndex="2"
+                                            GridPane.columnIndex="1"/>
+
+                            </children>
+
+                        </GridPane>
+
+                        <TableView fx:id="tablePeminjaman" VBox.vgrow="ALWAYS">
+
+                            <columns>
+
+                                <TableColumn text="Nama"
+                                             prefWidth="180"/>
+
+                                <TableColumn text="PC"
+                                             prefWidth="180"/>
+
+                                <TableColumn text="Tanggal"
+                                             prefWidth="180"/>
+
+                                <TableColumn text="Status"
+                                             prefWidth="180"/>
+
+                            </columns>
+
+                        </TableView>
+
+                        <HBox alignment="CENTER_RIGHT" spacing="10">
+
+                            <children>
+
+                                <Button text="Simpan"
+                                        onAction="#simpan"/>
+
+                                <Button text="Reset"
+                                        onAction="#reset"/>
+
+                            </children>
+
+                        </HBox>
+
+                    </children>
+
+                </VBox>
+
+            </center>
+
+            <!-- FOOTER -->
+            <bottom>
+
+                <HBox alignment="CENTER">
+
+                    <padding>
+                        <Insets top="10" bottom="10"/>
+                    </padding>
+
+                    <children>
+
+                        <Label text="© 2026 Aplikasi Peminjaman PC"/>
+
+                    </children>
+
+                </HBox>
+
+            </bottom>
+
+        </BorderPane>
+
+    </children>
+
+</AnchorPane>
