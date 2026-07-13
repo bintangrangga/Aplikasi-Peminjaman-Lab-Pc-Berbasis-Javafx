@@ -24,14 +24,11 @@ Aplikasi desktop berbasis JavaFX untuk pengelolaan peminjaman komputer laborator
 
 src/
 ├── model
+
 ├── repository
+
 ├── service
+
 ├── exception
+
 └── ui
-
-## Status
-
-Kemajuan 1:
-- Analisis kebutuhan selesai
-- Pembagian tugas selesai
-- Perancangan awal sistem selesai
