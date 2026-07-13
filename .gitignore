@@ -1,0 +1,27 @@
+# IDE & Editor Config
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# Build & Compilation Outputs
+target/
+build/
+out/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Log Files & Environment
+*.log
+.env
